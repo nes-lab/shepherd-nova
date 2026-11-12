@@ -1,5 +1,13 @@
 # News and upcoming Events
 
+## November 2026
+
+Feature-Update:
+Users can now rescale Energy-Environments with `.rescale_factor` to answer question like
+"What if I use a larger solar cell?".
+It's also possible to begin emulation at a later point in (long) Environments with `.time_start_offset`.
+For experiments that don't require super accurate sync, but cause warnings due to very high recording-rates it is possible to raise the error-threshold. [Example-code is shown on the release-page](https://github.com/nes-lab/shepherd-webapi/releases/tag/v2026.11.1)
+
 ## October 2026
 
 Release of two QoL-Updates!
