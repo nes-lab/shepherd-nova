@@ -95,7 +95,7 @@ In addition to the discrete warnings each observer also records & timestamps uti
   - The recorder will additionally warn about broken real-time conditions. This is important as it delays the following chip-select flank for triggering the ADC isochronously.
 - **PRU1** running the GPIO-Tracer monitors the **worst timedelta** between reading GPIO-states.
   - Shepherd guarantees 1 MSps, but often surpasses that.
-  - In comparison to tracing power, the sampling rate is not fixed.
+  - In comparison to tracing power, the sampling rate is not fixed and the recording is event-based.
   - Just checking unchanged states currently (May 2025) results in 1.4 MHz minimal, 2.2 MHz mean and 2.9 MHz maximum rate.
   - When states change and data has to be written, the rates will degrade to 1.1, 1.6 & 1.7 MHz respectively.
 - Linux allows recording **system utilization**, specifically from CPU, RAM, network-IO & filesystem-IO
