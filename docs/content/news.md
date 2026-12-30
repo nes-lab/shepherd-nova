@@ -1,5 +1,18 @@
 # News and upcoming Events
 
+## December 2026
+
+The [EnergyEnvironments](https://shepherd.cfaed.tu-dresden.de:8000/resources/EnergyEnvironment) were updated.
+They offer new variants and an improved compression.
+New are voltage-ramps with multiple step-sizes and -durations.
+Synthetic profiles now stream with ~ 10 kiB/s (down from 270 kiB/s) and Bonito has 180 kiB/s (was 530).
+
+The improved compression mitigates sync-issues, caused by unsymmetric routes to the time-master.
+Our network is not time-aware so PTP must run in p2p-mode.
+The outgoing sheep-interface uses hardware-timestamping & QoS to give PTP a higher prio.
+Unfortunately the incoming sheep-interface can't get the same treatment and used to congest.
+Initial tests show promising results with GPIO-Tracer recording continuous 1 MBaud UART.
+
 ## November 2026
 
 Feature-Update:
